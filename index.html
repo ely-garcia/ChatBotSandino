@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>G.E.S.T.A.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== INTRO ANIMADA ===== -->
+  <div id="splash" class="splash">
+    <img src="logo.png" alt="Logo G.E.S.T.A." class="splash-logo">
+    <div class="splash-text">
+      <h1>G.E.S.T.A.</h1>
+      <p>Generador Educativo sobre la Soberanía y Trayectoria de Augusto C. Sandino</p>
+    </div>
+  </div>
+
+  <!-- ===== APLICACIÓN PRINCIPAL ===== -->
+  <div id="app" class="app hidden">
+    
+    <header class="header">
+      <h1>G.E.S.T.A.</h1>
+      <p class="subtitle">
+        El conocimiento de la lucha por la soberanía nacional está en tus manos
+      </p>
+    </header>
+
+    <div id="chat" class="chat"></div>
+
+    <div class="quick">
+      <button onclick="quickAsk('¿Quién fue Sandino?')">¿Quién fue?</button>
+      <button onclick="quickAsk('Pacto del Espino Negro')">Espino Negro</button>
+      <button onclick="quickAsk('retirada final')">Retirada</button>
+    </div>
+
+    <form id="form">
+      <input id="input" placeholder="Escribe tu pregunta aquí...">
+      <button>Enviar</button>
+    </form>
+
+  </div>
+
+  <script src="bot.js"></script>
+</body>
+</html>
